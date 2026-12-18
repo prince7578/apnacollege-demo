@@ -1,4 +1,4 @@
 # apnacollege-demo
 this is my first  Git Repository
 <br>
-Author-prince kumar
+Author-prince (Appna college)
